@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 制作技能的输出
+计划.md
+
+# WorkBuddy 项目数据（勿删本地目录，仅不入库）
+.workbuddy/
+
+# obsidian 项目数据（勿删本地目录，仅不入库）
+.obsidian/
